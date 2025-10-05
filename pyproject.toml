@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "python-data-analysis"
+version = "0.1.0"
+description = "Personal data analysis toolbox"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "xfq-L", email = "liuyw565@gmail.com" }]
+license = { text = "MIT" }
+# dependencies = ["pandas>=2.0"]  # 需要时再打开
+
+[tool.setuptools.packages.find]
+where = ["src"]

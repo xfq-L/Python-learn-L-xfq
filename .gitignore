@@ -72,7 +72,7 @@ site/
 
 # ---------- 编辑器/IDE ----------
 # PyCharm（如需忽略整个 .idea，取消注释下一行）
-#.idea/
+.idea/
 # VS Code（如需忽略整个 .vscode，取消注释下一行）
 #.vscode/
 .ruff_cache/
